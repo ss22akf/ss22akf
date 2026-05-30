@@ -1,4 +1,4 @@
-# Hi, I'm Sayyoojya 👋
+# Hi, I'm Sayoojya 👋
 
 Graduate Software Developer | BSc Computer Science with AI — University of Hertfordshire 2026
 
